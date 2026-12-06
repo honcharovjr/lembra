@@ -2,6 +2,8 @@
 
 Remember what moved you: a personal tracker for music, films/TV and books, with structured ratings, fruit tiers and listening stats.
 
+**Live:** https://lembra-six.vercel.app (auto-deploys from `main` on Vercel)
+
 ## What's in this package
 - `CLAUDE.md`: standing instructions that Claude Code reads automatically
 - `docs/SPEC.md`: features, data model, rating formula, tiers, import rules, roadmap
