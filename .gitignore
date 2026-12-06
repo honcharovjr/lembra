@@ -9,3 +9,6 @@ __pycache__/
 # Personal Apple Music export (phase 2) — never commit
 *Play Activity*.csv
 data/private/
+test-results/
+playwright-report/
+dev-dist/

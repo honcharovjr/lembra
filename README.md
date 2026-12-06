@@ -19,3 +19,12 @@ Remember what moved you: a personal tracker for music, films/TV and books, with 
    ```
 3. Open the folder in Claude Code and paste the contents of `docs/FIRST_PROMPT.md`.
 4. Request your Apple Music data at privacy.apple.com, so that `Apple Music Play Activity.csv` is ready for phase 2.
+
+## Development
+```
+npm install
+npm run dev          # http://localhost:5173
+npm test             # unit tests (Vitest)
+npm run test:e2e     # smoke tests (Playwright; first run: npx playwright install chromium)
+npm run build        # typecheck + production PWA build in dist/
+```

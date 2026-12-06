@@ -1,0 +1,31 @@
+/* Design tokens — docs/DESIGN.md "Adaptive night". */
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#e9e8e3, #09090a);
+  --sf: light-dark(rgba(255, 255, 255, 0.72), rgba(22, 22, 25, 0.62));
+  --sf2: light-dark(rgba(255, 255, 255, 0.9), rgba(34, 34, 38, 0.7));
+  --ink: light-dark(#121212, #f2f0ea);
+  --mu: light-dark(#5f5e59, #97958e);
+  --ln: light-dark(rgba(0, 0, 0, 0.1), rgba(255, 255, 255, 0.08));
+  --hl: light-dark(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.07));
+  --shelf: rgba(8, 8, 9, 0.82); /* always dark */
+  --acc: #e0a25a; /* replaced at runtime by the artwork in view */
+  --violet: #5a4bd6;
+
+  --up: #7fe39a;
+  --down: #ff8a8a;
+
+  --font-display: 'Funnel Display Variable', 'Funnel Display', system-ui, sans-serif;
+  --font-sans: 'Funnel Sans Variable', 'Funnel Sans', system-ui, sans-serif;
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --stagger: 55ms;
+
+  --r-glass: 22px;
+  --r-card: 24px;
+  --r-pill: 999px;
+}
+
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }

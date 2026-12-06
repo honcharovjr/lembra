@@ -1,0 +1,19 @@
+.tilt {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.5s var(--ease);
+  will-change: transform;
+}
+.moving { transition: transform 0.08s linear; }
+.glare {
+  position: absolute;
+  inset: 3% 3% 6% 3%;
+  border-radius: 10px;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--gx, 30%) var(--gy, 20%), rgba(255, 255, 255, 0.28), transparent 45%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  mix-blend-mode: screen;
+}
+.tilt:hover .glare { opacity: 1; }

@@ -1,0 +1,11 @@
+.obj { display: block; width: 100%; height: auto; }
+
+.booklet, .disc {
+  transition: opacity 0.5s, transform 0.9s var(--ease);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.closed .disc { opacity: 0; transform: rotate(-60deg); }
+.open .booklet { opacity: 0; transform: translateX(-16%); }
+.obj:hover .disc { transform: rotate(18deg); }
+.closed:hover .disc { transform: rotate(-60deg); }
